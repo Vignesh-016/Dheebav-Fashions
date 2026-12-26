@@ -1,0 +1,3 @@
+/* Admin-specific additions. Shared design tokens and responsive primitives live in ../../assets/css/app.css. */
+.admin-main > .notice { margin-bottom: 22px; }
+.admin-side nav { margin-top: 10px; }
